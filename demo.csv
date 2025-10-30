@@ -1,0 +1,251 @@
+,country-name,capital-name
+0,Andorra,Andorra la Vella
+1,United Arab Emirates,Abu Dhabi
+2,Afghanistan,Kabul
+3,Antigua and Barbuda,St. John's
+4,Anguilla,The Valley
+5,Albania,Tirana
+6,Armenia,Yerevan
+7,Angola,Luanda
+8,Antarctica,None
+9,Argentina,Buenos Aires
+10,American Samoa,Pago Pago
+11,Austria,Vienna
+12,Australia,Canberra
+13,Aruba,Oranjestad
+14,Åland,Mariehamn
+15,Azerbaijan,Baku
+16,Bosnia and Herzegovina,Sarajevo
+17,Barbados,Bridgetown
+18,Bangladesh,Dhaka
+19,Belgium,Brussels
+20,Burkina Faso,Ouagadougou
+21,Bulgaria,Sofia
+22,Bahrain,Manama
+23,Burundi,Bujumbura
+24,Benin,Porto-Novo
+25,Saint Barthélemy,Gustavia
+26,Bermuda,Hamilton
+27,Brunei,Bandar Seri Begawan
+28,Bolivia,Sucre
+29,Bonaire,Kralendijk
+30,Brazil,Brasília
+31,Bahamas,Nassau
+32,Bhutan,Thimphu
+33,Bouvet Island,None
+34,Botswana,Gaborone
+35,Belarus,Minsk
+36,Belize,Belmopan
+37,Canada,Ottawa
+38,Cocos [Keeling] Islands,West Island
+39,Democratic Republic of the Congo,Kinshasa
+40,Central African Republic,Bangui
+41,Republic of the Congo,Brazzaville
+42,Switzerland,Bern
+43,Ivory Coast,Yamoussoukro
+44,Cook Islands,Avarua
+45,Chile,Santiago
+46,Cameroon,Yaoundé
+47,China,Beijing
+48,Colombia,Bogotá
+49,Costa Rica,San José
+50,Cuba,Havana
+51,Cape Verde,Praia
+52,Curacao,Willemstad
+53,Christmas Island,Flying Fish Cove
+54,Cyprus,Nicosia
+55,Czech Republic,Prague
+56,Germany,Berlin
+57,Djibouti,Djibouti
+58,Denmark,Copenhagen
+59,Dominica,Roseau
+60,Dominican Republic,Santo Domingo
+61,Algeria,Algiers
+62,Ecuador,Quito
+63,Estonia,Tallinn
+64,Egypt,Cairo
+65,Western Sahara,Laâyoune / El Aaiún
+66,Eritrea,Asmara
+67,Spain,Madrid
+68,Ethiopia,Addis Ababa
+69,Finland,Helsinki
+70,Fiji,Suva
+71,Falkland Islands,Stanley
+72,Micronesia,Palikir
+73,Faroe Islands,Tórshavn
+74,France,Paris
+75,Gabon,Libreville
+76,United Kingdom,London
+77,Grenada,St. George's
+78,Georgia,Tbilisi
+79,French Guiana,Cayenne
+80,Guernsey,St Peter Port
+81,Ghana,Accra
+82,Gibraltar,Gibraltar
+83,Greenland,Nuuk
+84,Gambia,Bathurst
+85,Guinea,Conakry
+86,Guadeloupe,Basse-Terre
+87,Equatorial Guinea,Malabo
+88,Greece,Athens
+89,South Georgia and the South Sandwich Islands,Grytviken
+90,Guatemala,Guatemala City
+91,Guam,Hagåtña
+92,Guinea-Bissau,Bissau
+93,Guyana,Georgetown
+94,Hong Kong,Hong Kong
+95,Heard Island and McDonald Islands,None
+96,Honduras,Tegucigalpa
+97,Croatia,Zagreb
+98,Haiti,Port-au-Prince
+99,Hungary,Budapest
+100,Indonesia,Jakarta
+101,Ireland,Dublin
+102,Israel,None
+103,Isle of Man,Douglas
+104,India,New Delhi
+105,British Indian Ocean Territory,None
+106,Iraq,Baghdad
+107,Iran,Tehran
+108,Iceland,Reykjavik
+109,Italy,Rome
+110,Jersey,Saint Helier
+111,Jamaica,Kingston
+112,Jordan,Amman
+113,Japan,Tokyo
+114,Kenya,Nairobi
+115,Kyrgyzstan,Bishkek
+116,Cambodia,Phnom Penh
+117,Kiribati,Tarawa
+118,Comoros,Moroni
+119,Saint Kitts and Nevis,Basseterre
+120,North Korea,Pyongyang
+121,South Korea,Seoul
+122,Kuwait,Kuwait City
+123,Cayman Islands,George Town
+124,Kazakhstan,Astana
+125,Laos,Vientiane
+126,Lebanon,Beirut
+127,Saint Lucia,Castries
+128,Liechtenstein,Vaduz
+129,Sri Lanka,Colombo
+130,Liberia,Monrovia
+131,Lesotho,Maseru
+132,Lithuania,Vilnius
+133,Luxembourg,Luxembourg
+134,Latvia,Riga
+135,Libya,Tripoli
+136,Morocco,Rabat
+137,Monaco,Monaco
+138,Moldova,Chişinău
+139,Montenegro,Podgorica
+140,Saint Martin,Marigot
+141,Madagascar,Antananarivo
+142,Marshall Islands,Majuro
+143,Macedonia,Skopje
+144,Mali,Bamako
+145,Myanmar [Burma],Naypyitaw
+146,Mongolia,Ulan Bator
+147,Macao,Macao
+148,Northern Mariana Islands,Saipan
+149,Martinique,Fort-de-France
+150,Mauritania,Nouakchott
+151,Montserrat,Plymouth
+152,Malta,Valletta
+153,Mauritius,Port Louis
+154,Maldives,Malé
+155,Malawi,Lilongwe
+156,Mexico,Mexico City
+157,Malaysia,Kuala Lumpur
+158,Mozambique,Maputo
+159,Namibia,Windhoek
+160,New Caledonia,Noumea
+161,Niger,Niamey
+162,Norfolk Island,Kingston
+163,Nigeria,Abuja
+164,Nicaragua,Managua
+165,Netherlands,Amsterdam
+166,Norway,Oslo
+167,Nepal,Kathmandu
+168,Nauru,Yaren
+169,Niue,Alofi
+170,New Zealand,Wellington
+171,Oman,Muscat
+172,Panama,Panama City
+173,Peru,Lima
+174,French Polynesia,Papeete
+175,Papua New Guinea,Port Moresby
+176,Philippines,Manila
+177,Pakistan,Islamabad
+178,Poland,Warsaw
+179,Saint Pierre and Miquelon,Saint-Pierre
+180,Pitcairn Islands,Adamstown
+181,Puerto Rico,San Juan
+182,Palestine,None
+183,Portugal,Lisbon
+184,Palau,Melekeok
+185,Paraguay,Asunción
+186,Qatar,Doha
+187,Réunion,Saint-Denis
+188,Romania,Bucharest
+189,Serbia,Belgrade
+190,Russia,Moscow
+191,Rwanda,Kigali
+192,Saudi Arabia,Riyadh
+193,Solomon Islands,Honiara
+194,Seychelles,Victoria
+195,Sudan,Khartoum
+196,Sweden,Stockholm
+197,Singapore,Singapore
+198,Saint Helena,Jamestown
+199,Slovenia,Ljubljana
+200,Svalbard and Jan Mayen,Longyearbyen
+201,Slovakia,Bratislava
+202,Sierra Leone,Freetown
+203,San Marino,San Marino
+204,Senegal,Dakar
+205,Somalia,Mogadishu
+206,Suriname,Paramaribo
+207,South Sudan,Juba
+208,São Tomé and Príncipe,São Tomé
+209,El Salvador,San Salvador
+210,Sint Maarten,Philipsburg
+211,Syria,Damascus
+212,Swaziland,Mbabane
+213,Turks and Caicos Islands,Cockburn Town
+214,Chad,N'Djamena
+215,French Southern Territories,Port-aux-Français
+216,Togo,Lomé
+217,Thailand,Bangkok
+218,Tajikistan,Dushanbe
+219,Tokelau,None
+220,East Timor,Dili
+221,Turkmenistan,Ashgabat
+222,Tunisia,Tunis
+223,Tonga,Nuku'alofa
+224,Turkey,Ankara
+225,Trinidad and Tobago,Port of Spain
+226,Tuvalu,Funafuti
+227,Taiwan,Taipei
+228,Tanzania,Dodoma
+229,Ukraine,Kiev
+230,Uganda,Kampala
+231,U.S. Minor Outlying Islands,None
+232,United States,Washington
+233,Uruguay,Montevideo
+234,Uzbekistan,Tashkent
+235,Vatican City,Vatican City
+236,Saint Vincent and the Grenadines,Kingstown
+237,Venezuela,Caracas
+238,British Virgin Islands,Road Town
+239,U.S. Virgin Islands,Charlotte Amalie
+240,Vietnam,Hanoi
+241,Vanuatu,Port Vila
+242,Wallis and Futuna,Mata-Utu
+243,Samoa,Apia
+244,Kosovo,Pristina
+245,Yemen,Sanaa
+246,Mayotte,Mamoudzou
+247,South Africa,Pretoria
+248,Zambia,Lusaka
+249,Zimbabwe,Harare

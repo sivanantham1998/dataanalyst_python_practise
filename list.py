@@ -1,0 +1,20 @@
+a=["html","css","javascript","demo"]
+print(a)
+print(a[-2])
+print(a[0:2])
+a[1]="cascading style sheet"
+a.insert(0,"c")
+a.append("python")
+a.remove("c")
+a.pop()
+a.pop()
+b=a.copy()
+print(b)
+print(a.count("html"))
+a.extend("css")
+a.extend("sivanantham")
+print(a)
+print(a[::-1])
+reverse=a[::-1]
+demo="".join(reverse)
+print(demo)
